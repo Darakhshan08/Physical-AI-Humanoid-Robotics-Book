@@ -1,0 +1,203 @@
+{
+  "/docs-4f4": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/docs-2c7": {
+    "__comp": "a7bd4aaa",
+    "__props": "0058b4c6"
+  },
+  "/docs-518": {
+    "__comp": "a94703ab"
+  },
+  "/docs/appendices/cloud-setup-043": {
+    "__comp": "17896441",
+    "content": "c04242b8"
+  },
+  "/docs/appendices/glossary-6d0": {
+    "__comp": "17896441",
+    "content": "96b93c9b"
+  },
+  "/docs/appendices/hardware-setup-039": {
+    "__comp": "17896441",
+    "content": "daa3c341"
+  },
+  "/docs/appendices/resources-74a": {
+    "__comp": "17896441",
+    "content": "e7d545e8"
+  },
+  "/docs/appendices/troubleshooting-f31": {
+    "__comp": "17896441",
+    "content": "2de4f7b6"
+  },
+  "/docs/capstone/capstone-architecture-bf0": {
+    "__comp": "17896441",
+    "content": "fe487b15"
+  },
+  "/docs/capstone/capstone-deployment-bdb": {
+    "__comp": "17896441",
+    "content": "69409159"
+  },
+  "/docs/capstone/capstone-integration-154": {
+    "__comp": "17896441",
+    "content": "eadcd0f4"
+  },
+  "/docs/capstone/capstone-manipulation-bb8": {
+    "__comp": "17896441",
+    "content": "53bbb5ae"
+  },
+  "/docs/capstone/capstone-navigation-c90": {
+    "__comp": "17896441",
+    "content": "5a3fb785"
+  },
+  "/docs/capstone/capstone-overview-820": {
+    "__comp": "17896441",
+    "content": "6efa5cab"
+  },
+  "/docs/capstone/voice-pipeline-0c9": {
+    "__comp": "17896441",
+    "content": "b4a0be4e"
+  },
+  "/docs/category/appendices-00f": {
+    "__comp": "14eb3368",
+    "__props": "cc3538f0"
+  },
+  "/docs/category/part-1-the-robotic-nervous-system---ros-2-675": {
+    "__comp": "14eb3368",
+    "__props": "beee9b60"
+  },
+  "/docs/category/part-2-the-digital-twin---gazebo--unity-9aa": {
+    "__comp": "14eb3368",
+    "__props": "acbc9cf6"
+  },
+  "/docs/category/part-3-the-ai-robot-brain---nvidia-isaac-a60": {
+    "__comp": "14eb3368",
+    "__props": "0c31a954"
+  },
+  "/docs/category/part-4-vision-language-action---vla-a35": {
+    "__comp": "14eb3368",
+    "__props": "93396135"
+  },
+  "/docs/category/part-5-capstone-project-1bb": {
+    "__comp": "14eb3368",
+    "__props": "35ef5ae5"
+  },
+  "/docs/intro/course-overview-5be": {
+    "__comp": "17896441",
+    "content": "cf5eff2d"
+  },
+  "/docs/intro/environment-setup-656": {
+    "__comp": "17896441",
+    "content": "c51505ee"
+  },
+  "/docs/intro/what-is-physical-ai-adc": {
+    "__comp": "17896441",
+    "content": "0c4d1822"
+  },
+  "/docs/intro/why-humanoid-robots-cf9": {
+    "__comp": "17896441",
+    "content": "54175c03"
+  },
+  "/docs/module-1-ros2/architecture-288": {
+    "__comp": "17896441",
+    "content": "2fbd9482"
+  },
+  "/docs/module-1-ros2/bridging-agents-aaa": {
+    "__comp": "17896441",
+    "content": "109e8eda"
+  },
+  "/docs/module-1-ros2/launch-files-c0a": {
+    "__comp": "17896441",
+    "content": "b1e21d23"
+  },
+  "/docs/module-1-ros2/nodes-topics-services-761": {
+    "__comp": "17896441",
+    "content": "772fc79f"
+  },
+  "/docs/module-1-ros2/python-packages-67a": {
+    "__comp": "17896441",
+    "content": "ac8f755e"
+  },
+  "/docs/module-1-ros2/urdf-humanoids-965": {
+    "__comp": "17896441",
+    "content": "db7f002e"
+  },
+  "/docs/module-2-simulation/gazebo-setup-dde": {
+    "__comp": "17896441",
+    "content": "035c87b2"
+  },
+  "/docs/module-2-simulation/hri-simulation-ce3": {
+    "__comp": "17896441",
+    "content": "2adf4a22"
+  },
+  "/docs/module-2-simulation/physics-simulation-fae": {
+    "__comp": "17896441",
+    "content": "b9a9ec93"
+  },
+  "/docs/module-2-simulation/sensor-simulation-8df": {
+    "__comp": "17896441",
+    "content": "74f49495"
+  },
+  "/docs/module-2-simulation/unity-rendering-db9": {
+    "__comp": "17896441",
+    "content": "c165dcc4"
+  },
+  "/docs/module-2-simulation/urdf-sdf-e2e": {
+    "__comp": "17896441",
+    "content": "8d0251f9"
+  },
+  "/docs/module-3-isaac/isaac-overview-860": {
+    "__comp": "17896441",
+    "content": "8aae58f8"
+  },
+  "/docs/module-3-isaac/nav2-d2c": {
+    "__comp": "17896441",
+    "content": "88d6536f"
+  },
+  "/docs/module-3-isaac/reinforcement-learning-5f3": {
+    "__comp": "17896441",
+    "content": "043980c2"
+  },
+  "/docs/module-3-isaac/sim-to-real-7d4": {
+    "__comp": "17896441",
+    "content": "1e33f4fc"
+  },
+  "/docs/module-3-isaac/synthetic-data-df1": {
+    "__comp": "17896441",
+    "content": "d3a09f54"
+  },
+  "/docs/module-3-isaac/vslam-556": {
+    "__comp": "17896441",
+    "content": "33da6b90"
+  },
+  "/docs/module-4-vla/cognitive-planning-009": {
+    "__comp": "17896441",
+    "content": "bfcd38f8"
+  },
+  "/docs/module-4-vla/conversational-ai-609": {
+    "__comp": "17896441",
+    "content": "c493cbea"
+  },
+  "/docs/module-4-vla/kinematics-c90": {
+    "__comp": "17896441",
+    "content": "17105386"
+  },
+  "/docs/module-4-vla/locomotion-e71": {
+    "__comp": "17896441",
+    "content": "4c0c9e56"
+  },
+  "/docs/module-4-vla/manipulation-b92": {
+    "__comp": "17896441",
+    "content": "aea5eccd"
+  },
+  "/docs/module-4-vla/multimodal-662": {
+    "__comp": "17896441",
+    "content": "ad2b4381"
+  },
+  "/docs/module-4-vla/voice-to-action-7aa": {
+    "__comp": "17896441",
+    "content": "998ea858"
+  }
+}
